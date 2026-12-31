@@ -1,0 +1,3 @@
+# Godot 4 缓存目录不提交
+.godot/
+*.tmp
